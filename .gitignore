@@ -1,0 +1,25 @@
+# Segredos e configuração local
+.env
+*.env
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Editor / IDE
+.idea/
+*.iml
+.vscode/
+
+# Flutter / Dart (o app/.gitignore já cobre o restante)
+.dart_tool/
+build/
+android/local.properties
+
+# Pacotes e backups
+*.zip
+*.log
+.DS_Store
